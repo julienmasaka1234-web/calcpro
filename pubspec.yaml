@@ -1,0 +1,65 @@
+name: calc_pro
+description: A professional scientific calculator and electrical solver app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: any
+  riverpod_annotation: any
+  
+  # Math & Calculations
+  math_expressions: ^3.1.0
+  flutter_math_fork: ^0.7.1
+  vector_math: ^2.1.4
+  
+  # UI & Animations
+  fl_chart: any
+
+  audioplayers: any
+  
+  # Storage
+  hive: any
+  hive_flutter: any
+  path_provider: any
+  
+  # Localization
+  intl: 0.20.2
+  flutter_localizations:
+    sdk: flutter
+  
+  # Utils
+  equatable: any
+  uuid: any
+  python_ffi: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  analyzer: any
+  riverpod_generator: any
+  build_runner: any
+  hive_generator: any
+  dartpip: any
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/sounds/
+    - assets/images/
+    - assets/locale/
+  
+  fonts:
+    - family: Calculator
+      fonts:
+        - asset: assets/fonts/Calculator.ttf
+    - family: LCD
+      fonts:
+        - asset: assets/fonts/DSEG7Classic-Regular.ttf
